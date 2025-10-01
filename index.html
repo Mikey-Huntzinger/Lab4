@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Web Page</title>
+    <link rel="stylesheet" href="styles.css">
+
+<body>
+    <h1> Sign Up Form </h1>
+
+    <fieldset>
+    <legend>Sign Up</legend>
+    First Name: <input type="text"><br> 
+    Last Name: <input type="text"><br> 
+    Email: <input type="text"><br> 
+    Phone Number:<input type="text"><br><br>
+    Zip Code: <input type="text" id="zip"> <span id="zipError"></span><br>
+    City: <span id="city" class="zips"></span>
+    <br>
+    Latitude: <span id="lat" class="zips"></span>
+    <br>
+    Longitude:<span id="long" class="zips"></span>
+    <br><br>
+    State:  <select id="statesSelect"></select><br>
+    Select a County: <select id="countiesSelect"></select><br>
+
+    Desired Username: <input type="text" id="username"><span id="failedUsername"></span><br>
+    Password: <input type="password" id="password">
+    <span id="passwordSuggest"></span>
+    <br>
+    Type Password Again: <input type="password" id="password2"> <span id="passwordMismatch"></span><br>
+    <input type="submit" value="Sign up!" class="btn">
+    </fieldset>
+
+ <script src="script.js"></script>
+</body>
+</html>

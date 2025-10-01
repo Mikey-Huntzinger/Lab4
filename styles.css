@@ -1,0 +1,33 @@
+
+/* Body styles */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    color: #222;
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+/* Headings */
+h1 {
+    margin-bottom: 16px;
+    color: #333;
+    text-align: center;
+    text-shadow: 2px 2px 4px #aaa;
+    box-shadow: #333 1px 1px 2px;
+}
+
+/* Forms */
+input, select, textarea {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-bottom: 12px;
+    width: 100%;
+    font-size: 1em;
+}
+
+.zips {
+    font-weight: bold;
+    text-shadow: #359e74 1px 1px 2px;
+}
